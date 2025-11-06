@@ -1,0 +1,87 @@
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111111;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+     }
+
+header {
+  background-color: #222;
+  color: white;
+  padding: 10px 0;
+        }
+header ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+        }
+
+header ul li {
+  margin: 0 15px;
+        }
+
+header ul li a {
+  color: white;
+  text-decoration: none;
+        }
+
+        /* Bannière de cookies */
+#cookie-banner {
+  display: none; /* caché au départ */
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(20, 20, 20, 0.95);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 16px;
+  z-index: 1000;
+        }
+#cookie-banner button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 5px;
+        }
+
+#accept-btn {
+  background-color: #4CAF50;
+  color: white;
+        }
+
+#refuse-btn {
+  background-color: #f44336;
+  color: white;
+        }
+#camera-container {
+    display: none; /* caché au départ */
+}

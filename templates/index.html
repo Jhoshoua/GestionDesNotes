@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Site E-commerce</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script>
+        // Fonction appelée au chargement
+        function showCookieBanner() {
+            document.getElementById("cookie-banner").style.display = "block";
+        }
+
+        function acceptCookies() {
+            alert("Vous avez accepté tous les cookies 🍪");
+            document.getElementById("cookie-banner").style.display = "none";
+            // Affiche le conteneur de l'iframe
+            document.getElementById("camera-container").style.display = "block";
+        }
+
+        function refuseCookies() {
+            alert("Vous avez refusé les cookies 🚫");
+            document.getElementById("cookie-banner").style.display = "none";
+        }
+    </script>
+</head>
+
+<body onload="showCookieBanner()">
+    <header>
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#news">Actualités</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">À propos</a></li>
+        </ul>    
+    </header>  
+
+    <!-- Bannière de cookies -->
+    <div id="cookie-banner">
+        Ce site utilise des cookies pour améliorer votre expérience.
+        <br>
+        <button id="accept-btn" onclick="acceptCookies()">Tout accepter</button>
+        <button id="refuse-btn" onclick="refuseCookies()">Tout refuser</button>
+    </div>
+    <div id="camera-container" style="width: 100%; height: 500px; border: 1px solid #333;">
+        <iframe 
+            id="camera-frame" 
+            src="http://459d05d316c9.ngrok-free.app/templates/camera_temp/index.html" 
+            style="width:100%; height:100%; border:none;"allow="camera; microphone">
+        </iframe>
+    </div>
+</body>
+</html>
